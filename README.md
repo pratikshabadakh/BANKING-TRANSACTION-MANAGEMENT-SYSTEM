@@ -61,13 +61,13 @@ Relational integrity maintained using **Foreign Key Constraints**.
 
 ##  Sample Analytical Queries
 
-### 🔹 Top 3 Customers by Transaction Amount
+###  Top 3 Customers by Transaction Amount
 Uses aggregation + subquery + ROWNUM.
 
-### 🔹 Customers with Above-Average Balance
+###  Customers with Above-Average Balance
 Uses nested subquery.
 
-### 🔹 Transaction Summary Report
+###  Transaction Summary Report
 Uses GROUP BY and aggregation functions.
 
 ##  Sample Use Cases
@@ -75,7 +75,7 @@ Uses GROUP BY and aggregation functions.
 - Track transaction summaries
 - Analyze customer balance patterns
 - Generate structured banking reports
-## ▶️ How to Run the Project
+##  How to Run the Project
 
 1. Open Oracle SQL*Plus
 2. Run table creation scripts:

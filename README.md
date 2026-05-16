@@ -75,8 +75,8 @@ Uses GROUP BY and aggregation functions.
 - Track transaction summaries
 - Analyze customer balance patterns
 - Generate structured banking reports
-##  How to Run the Project
 
+##  How to Run the Project
 1. Open Oracle SQL*Plus
 2. Run table creation scripts:
    ```sql

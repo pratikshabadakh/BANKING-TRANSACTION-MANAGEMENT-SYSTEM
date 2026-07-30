@@ -1,4 +1,4 @@
-# BANKING-TRANSACTION-MANAGEMENT-SYSTEM  (Oracle SQL)
+# BANKING-TRANSACTION-MANAGEMENT-SYSTEM  (SQL)
 
 # 📌 Project Overview
 The Banking Transaction Management System is a relational database project developed using **Oracle SQL (SQL*Plus)**.  
